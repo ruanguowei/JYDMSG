@@ -18,49 +18,8 @@
     "useIsolateContext": true,
     "ignoreDevUnusedFiles": true
   },
-  "condition": {
-    "miniprogram": {
-      "list": [
-        {
-          "name": "pages/pottery-test/index",
-          "pathName": "pages/pottery-test/index",
-          "query": "",
-          "scene": null,
-          "launchMode": "default"
-        },
-        {
-          "name": "首页",
-          "pathName": "pages/home/index",
-          "query": ""
-        },
-        {
-          "name": "展览",
-          "pathName": "pages/exhibition/index",
-          "query": "",
-          "scene": null
-        },
-        {
-          "name": "预约",
-          "pathName": "pages/appointment/index",
-          "query": "",
-          "scene": null
-        },
-        {
-          "name": "大陶展",
-          "pathName": "pages/pottery-exhibition/index",
-          "query": "",
-          "scene": null
-        },
-        {
-          "name": "个人中心",
-          "pathName": "pages/profile/index",
-          "query": "",
-          "scene": null
-        }
-      ]
-    }
-  },
+  "condition": {},
   "description": "项目私有配置文件。此文件中的内容将覆盖 project.config.json 中的相同字段。项目的改动优先同步到此文件中。详见文档：https://developers.weixin.qq.com/miniprogram/dev/devtools/projectconfig.html",
   "projectname": "miniprogram-4",
-  "libVersion": "2.20.1"
+  "libVersion": "3.17.6"
 }

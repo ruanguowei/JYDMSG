@@ -12,3 +12,7 @@ $RECYCLE.BIN/
 
 # Node.js
 node_modules/
+
+# 含个人信息的本地资料，不入库
+exports_2026/
+素材/
